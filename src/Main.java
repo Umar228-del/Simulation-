@@ -26,5 +26,7 @@ public class Main {
         simulation.nextTurn();
         simulation.nextTurn();
         simulation.nextTurn();
+
+        System.out.println("Hello");
     }
 }
