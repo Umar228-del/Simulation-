@@ -27,7 +27,7 @@ public class Main {
         simulation.nextTurn();
         simulation.nextTurn();
 
-        System.out.println("Hello");
+        System.out.println("Hello World");
 
         System.out.println("Изменения в ветке dev");
     }
