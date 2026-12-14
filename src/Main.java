@@ -30,5 +30,7 @@ public class Main {
         System.out.println("Hello World");
 
         System.out.println("Изменения в ветке dev");
+
+        System.out.println("hdwjj");
     }
 }
